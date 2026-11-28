@@ -1,0 +1,13 @@
+# Local LLM binaries, weights, logs, and runtime state
+runner/bin/
+runner/models/
+runner/*.log
+runner/.active-model
+runner/.llama-server.pid
+runner/.llama-server.lock
+runner/.embedder.pid
+
+# Python bytecode
+__pycache__/
+*.pyc
+data/
